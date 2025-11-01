@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventsGuide - Discover Local Events</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/6.6.6/css/flag-icons.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <i class="fas fa-calendar-star me-2"></i>EventsGuide
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html" data-i18n="nav.home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="events.html" data-i18n="nav.events">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html" data-i18n="nav.about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html" data-i18n="nav.contact">Contact</a>
+                </li>
+            </ul>
+            <!-- Language Switcher -->
+            <div class="dropdown ms-2">
+                <button class="btn btn-outline-light btn-sm dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown">
+                    <span id="flag" class="fi fi-us"></span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item language-option" href="#" data-lang="en">English</a></li>
+                    <li><a class="dropdown-item language-option" href="#" data-lang="ar">العربية</a></li>
+                </ul>
+            </div>
+            <button class="btn btn-outline-light btn-sm ms-2" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative">
+      <div class="container">
+        <div id="heroCarousel">
+          <!-- Hero carousel will be loaded by JavaScript -->
+        </div>
+      </div>
+      <div
+        class="bg-primary rounded d-flex align-items-center gap-5 p-3 ms-3 text-light"
+        style="width: fit-content; margin: 0 auto;"
+      >
+        <div>
+          <p>abdul_hamid_285088</p>
+        </div>
+        <div>
+          <p>mayar_279860</p>
+        </div>
+        <div>
+          <p>naghm_240068</p>
+        </div>
+        <div>
+          <p>bilal_289964</p>
+        </div>
+        <div>
+          <p>fadel_198639</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Events Slider -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="home.top_events">Top Events This Week</h2>
+        <div id="eventsCarousel">
+          <!-- Top events carousel will be loaded by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="home.categories">Browse by Category</h2>
+        <div class="row text-center" id="categoriesContainer">
+          <!-- Categories will be loaded by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Events -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold" data-i18n="home.latest_events">Latest Events</h2>
+        <div class="row" id="latestEvents">
+          <!-- Events will be loaded here by JavaScript -->
+        </div>
+        <div class="text-center mt-4">
+          <a href="events.html" data-i18n="home.view_all_events" class="btn btn-primary btn-lg"
+            >View All Events</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="bg-dark text-light py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <h5 class="fw-bold mb-3">
+                    <i class="fas fa-calendar-star me-2"></i>EventsGuide
+                </h5>
+                <p data-i18n="footer.description">Your ultimate guide to discovering amazing local events and activities in your city.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h5 class="fw-bold mb-3" data-i18n="footer.contact_info">Contact Info</h5>
+                <p><i class="fas fa-envelope me-2"></i>info@eventsguide.com</p>
+                <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                <p><i class="fas fa-map-marker-alt me-2"></i>123 Event Street, City, State</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h5 class="fw-bold mb-3" data-i18n="footer.follow_us">Follow Us</h5>
+                <div class="social-links">
+                    <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4">
+        <div class="text-center">
+            <p data-i18n="footer.copyright">&copy; 2025 EventsGuide. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
